@@ -16,6 +16,16 @@
       "tintColor": "#365E98",
       "versions": [
         {
+          "version": "0.2.181",
+          "buildVersion": "181",
+          "date": "2026-11-29",
+          "localizedDescription": "**Install with FlekStore:** https://flekstore.com/madeira\n**Support me:** [Buy Me a Coffee](https://buymeacoffee.com/camhawk)\n\n---\n\n**Madeira Nightly 0.2.181**\nEverything since 0.2.180. This is a test build and most of it has not been tested on a device yet: please send a log with Get Help for anything that breaks.\nSo far the iPhone build is untested on a device; on iPad it has passed launch and game checks (LEGO Star Wars passed, more in progress).\n\n**What's New**\n• **Steam online status:** Madeira no longer says you're offline while the JIT shortcut has mobile data switched off (not yet tested on cellular)\n• **Library:** Select several games and delete them at once; touch and hold a game to Uninstall\n• **Stores:** a Windows Desktop button, with Add a Free Game and Steam Workshop in the + menu; sign-in is in Settings\n• **Add a Free Game:** a new sheet\n• **Quit game:** if a game is still running 30 seconds later, Madeira closes itself (not for games started through Madeira Dock)\n• **Storage:** rows open their folder in Files; the recycle bins can be emptied\n• **Steam Big Picture:** off by default, in Settings > Appearance\n• **Steam:** import a controller layout\n• **Downloads:** optionally use Wi-Fi and cellular together (off by default, uses mobile data)\n• **Graphics packages (experimental):** import a .wcp package for one game\n• **Get Help:** tidier screens and a \"Game stuck? Get Help\" row in the in-game menu\n\n**Games (not yet tested on a device)**\n• **Brown Dust II:** fix for the installer's \"Path not found\" error and for the white screen\n• Other 32-bit Delphi programs and Unity games get those two fixes automatically\n• New recommended settings: Halo: The Master Chief Collection, Euro Truck Simulator 2, Resident Evil 5, The Planet Crafter, Welcome to Elderfield, Yume Nikki\n• Updated: Cyberpunk 2077, Project Zomboid, Subnautica 2\n• Halo: MCC can start without Easy Anti-Cheat (offline only)\n\n**Steam client**\n• The desktop Steam client no longer updates itself to a build Madeira Dock can't use\n• Optional repair for an unsupported client (`env.MADEIRA_DOCK_CLIENT_RESEED = 1`)\n\n**Engine**\n• Many crash and stability fixes in Direct3D, FEX, Wine and the iOS layer\n• Updated KosmicKrisp, DXVK and vkd3d-proton\n• Bad audio samples are silenced instead of playing as noise\n\nThanks to BOR1NG (Avery Felts), MetalSharp-Wine, Playport, Valve's Wine, Mullion, Mesa/KosmicKrisp, DXVK, vkd3d-proton and DXMT. Full source for this build is attached.\n\n---\n\n**Support me:** [Buy Me a Coffee](https://buymeacoffee.com/camhawk)\n",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.181-og/Madeira.Nightly.181.og.ipa",
+          "size": 235710936,
+          "sha256": "214439737d6efe9cfd46248b723b59a94bb7f92f267080723f00a7846fdae852",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.2.180",
           "buildVersion": "180",
           "date": "2026-11-27",
