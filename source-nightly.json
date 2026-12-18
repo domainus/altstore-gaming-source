@@ -16,6 +16,26 @@
       "tintColor": "#365E98",
       "versions": [
         {
+          "version": "0.2.215",
+          "buildVersion": "215",
+          "date": "2026-12-18",
+          "localizedDescription": "**Madeira Nightly 0.2.215**\n**Not yet tested on a device.** Please send a log with Get Help for anything that breaks.\n\n**What's New**\n- **Wine Linux is back:** pick it per game under Game details > Engine (download the Linux runtime first), with the Easy Anti-Cheat Linux option. Wine Linux engine by @twentyrru, using work by Zagrios\n- **Rocket League:** recommended settings are back\n- **OpenGL:** WineMetalGL is back (experimental), updated to 4.8.1, with an OpenGL picker\n- **Engine:** several older emulation and Vulkan fixes are back\n- **EA:** games bought on Steam show in the EA library; installs keep files already copied over\n- **FPS counter:** shows STALL when a game stops drawing\n- Files missing from recent builds are included again\n\nFull source for this build is attached.\n",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.215-og/Madeira.Nightly.215.og.ipa",
+          "size": 361615980,
+          "sha256": "0c28b68f889e8f3dc49d098f7707d34a21ada40534a26e73604d85efc638514c",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.2.212",
+          "buildVersion": "212",
+          "date": "2026-12-18",
+          "localizedDescription": "**Madeira Nightly 0.2.212**\nA test build. **Some files are missing from it:** OpenGL (WineMetalGL), the MFC runtime, ARM64 Vulkan and wineconsole. It has **no Wine Linux**. 0.2.215 brings them back.\n\n- Small additions since 0.2.209, switched off until they have been tested\n\nFull source for this build is attached.\n",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.212-og/Madeira.Nightly.212.og.ipa",
+          "size": 264979825,
+          "sha256": "ddc2ad417bb0fde97aae1340b3e12fe8fd3762ec7da05557ae43cac31f2e4362",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.2.209",
           "buildVersion": "209",
           "date": "2026-12-15",
@@ -113,16 +133,6 @@
           "downloadURL": "https://github.com/camhoc/Madeira/releases/download/v0.2.31/Madeira.Nightly.0.2.31.ipa",
           "size": 211695765,
           "sha256": "0328d66712865904c7a9eeb47f2447d30d1c18adb40b793138d686f301e14252",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.2.0",
-          "buildVersion": "90",
-          "date": "2026-11-17",
-          "localizedDescription": "**Install with FlekStore:** https://flekstore.com/madeira\n\n**Battle.net setup guide:** see the attached \"Battle.net setup guide.md\"\n\n---\n\n**Madeira Nightly 0.2.29**\nBattle.net + everything since 0.2.26\n**New**\n• **Battle.net runs, and StarCraft: Remastered starts from it (setup in the PDF)**\n• **.NET 10** in Settings › Runtimes\n• **Self-restart loops** (Fallout: NV) are stopped\n• **Low-memory message** when iOS gives less memory\n**Games**\n• **Cyberpunk 2077** starts (D3D12 fix)\n• **AC Mirage** passes its Developer Mode check\n• **Detroit: Become Human** gets Vulkan\n• **Sonic Generations** finds your controller\n• **Rust** and **Assetto Corsa** skip their launchers\n• **Steep** (Epic) waits for Ubisoft Connect\n• **Project DIVA MM+** fits in memory\n• **Slay the Spire 2** gets more room to load\n• **Black Ops III** sees the real CPU cores\n• **Denshattack!** keeps its full memory pool\n• **Hades II**, **L.A. Noire**, **The Forest**, **Just Cause 2**: new recommended settings\n• **Witcher 3** AVX settings removed\n**Fixes**\n• **Battle.net** no longer fills the memory pool\n• **Move to drive** no longer fails on a good copy\n• **Get Help** reports explain the config they show\n**Battle.net notes**\n• **First start** can stop at the logo: start again\n• **Error 2123** + repair on start: let it finish\n• **Keep Madeira in front** while it's open\n• **Overwatch 2** doesn't start yet, please don't report it\n**Logging**\n• More detail for **Steam code 42**, **crashes**, **lost mouse input** and **drive libraries**\nSend a log with Get Help for anything that breaks 🙏\n\n\n---\n\n**Support me:** [Buy Me a Coffee](https://buymeacoffee.com/camhawk)\n",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/v0.2.29/Madeira.Nightly.0.2.29.ipa",
-          "size": 210767227,
-          "sha256": "5d255c390902d5f2fff8e819673485d433df74735b3cb8ab1feec7e4a9c8f366",
           "minOSVersion": "18.0"
         }
       ],
