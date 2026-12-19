@@ -16,6 +16,16 @@
       "tintColor": "#365E98",
       "versions": [
         {
+          "version": "0.2.216",
+          "buildVersion": "216",
+          "date": "2026-12-18",
+          "localizedDescription": "**Madeira Nightly 0.2.216**\n**Not yet run on a device.** Please send a log with Get Help for anything that breaks.\nFull source for this build is attached. Wine Linux engine by @twentyrru, using work by Zagrios.\n\n**On by default:**\n- Game logs now upload after every run, and can be turned off in Settings > Logs > Send crash reports (`MADEIRA_LOG_OUTBOX`, `MADEIRA_LOG_EVERY_RUN`)\n- Wine Linux is the default only for the Epic Games copy of Rocket League (`MADEIRA_LINUX_DEFAULT`)\n- Black Ops III recommended settings (`MADEIRA_BO3_LIST`)\n- Fix this game offers fixes from known log patterns (`MADEIRA_AUTO_FIX_LOG_RULES`)\n\n**Off:**\n- Auto-fix by itself: nothing is applied without a tap (`MADEIRA_AUTO_FIX_SELF`)\n\n**Recommended settings lists updated:**\n- A.A.U. Black Site\n- Dawn of Defiance\n- Hollow Knight\n- Library of Ruina\n- Lunar Eclipse\n- Minecraft Dungeons\n- Project Zomboid\n- TEKKEN 8\n- White Knuckle\n",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.216-og/Madeira.Nightly.216.og.ipa",
+          "size": 361751285,
+          "sha256": "94fb42f3d963f11bfcbd7321116606f049396e9c925fdcb0eddd757db7d24d2f",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.2.215",
           "buildVersion": "215",
           "date": "2026-12-18",
@@ -123,16 +133,6 @@
           "downloadURL": "https://github.com/camhoc/Madeira/releases/download/v0.2.32/Madeira.Nightly.0.2.32.ipa",
           "size": 211756858,
           "sha256": "7271d31a234e0075b601a551874961ab0c75d38878e46c3fdabe62f23b8a2506",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.2.0",
-          "buildVersion": "98",
-          "date": "2026-11-18",
-          "localizedDescription": "**Battle.net setup guide:** see the attached \"Battle.net setup guide.md\"\r\n\r\n---\r\n\r\n**Madeira Nightly 0.2.31**\r\nEverything since 0.2.29\r\n**New**\r\n• **Batch uninstall:** Steam page → Select → pick games → Uninstall\r\n• **Move several games at once:** Settings → External drives → Move Games\r\n• **Reset All / Verify All:** Settings → All games\r\n• **Session menu tabs:** in a game, tap ☰ → Controls / Display / Power\r\n• **Mouse lock:** Settings → Mouse & keyboard\r\n• **Crash debug switch:** on a game's details page\r\n• **Player ID:** next to the app version, sent with Get Help\r\n• **Controllers** set themselves up automatically\r\n• **BepInEx mods** load automatically\r\n• **Get Game Parts:** .NET and Visual C++ in one step\r\n• **\"Did it work?\"** card after a game closes cleanly\r\n• **Links games open** (like Epic sign-in) open in Safari\r\n• **Clear message** when Enable JIT fails\r\n• **New recommended settings** for GOALS, Portal and .NET programs\r\n**Game fixes**\r\n• **BeamNG.drive** (ARM64): shaders work\r\n• **.NET games** no longer crash at start\r\n• **Battle.net** keeps its settings after Reset\r\n• **Mouse** re-lock, scroll wheel, side buttons 4/5\r\n• **UTF-16 .ini** config files read correctly\r\n**App fixes**\r\n• **No more black-screen freeze** with an external drive plugged in\r\n• **Moving a game** no longer gets stuck on \"waiting for cloud activity\"\r\n• **Bigger text** in the touch-control editor\r\n• **Reduce Motion** respected\r\n• **Better Get Help** crash reports\r\n• **Six layout and design fixes**\r\n**Known issue**\r\n• **Move Games** doesn't list every game yet. Fixed in the next build.\r\nSend a log with Get Help for anything that breaks 🙏\r\n\r\n\r\n---\r\n\r\n**Support me:** [Buy Me a Coffee](https://buymeacoffee.com/camhawk)",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/v0.2.31/Madeira.Nightly.0.2.31.ipa",
-          "size": 211695765,
-          "sha256": "0328d66712865904c7a9eeb47f2447d30d1c18adb40b793138d686f301e14252",
           "minOSVersion": "18.0"
         }
       ],
