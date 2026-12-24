@@ -4,8 +4,10 @@ import struct
 import sys
 import tempfile
 import unittest
+import urllib.error
 import zipfile
 from pathlib import Path
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import update_source as s
@@ -57,6 +59,21 @@ class TestUpdater(unittest.TestCase):
         })
         self.assertEqual(result["appPermissions"]["entitlements"],
                          ["com.example.permission", "get-task-allow"])
+
+    def test_missing_upstream_keeps_last_entry(self):
+        config = {"repository": "gone/app"}
+        old = {"versions": [{"version": "1"}]}
+
+        def failing(code):
+            error = urllib.error.HTTPError("https://api.github.com", code, "", None, None)
+            return patch.object(s, "github_releases", side_effect=error)
+
+        with failing(404):
+            self.assertIs(s.update_or_keep(config, old), old)
+            with self.assertRaises(urllib.error.HTTPError):
+                s.update_or_keep(config, None)
+        with failing(503), self.assertRaises(urllib.error.HTTPError):
+            s.update_or_keep(config, old)
 
     def test_config_and_source(self):
         source = json.loads(s.SOURCE_FILE.read_text())

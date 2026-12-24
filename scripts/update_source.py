@@ -16,6 +16,7 @@ import re
 import struct
 import sys
 import tempfile
+import urllib.error
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -281,11 +282,23 @@ def update_app(config: dict[str, str], old_app: dict[str, Any] | None) -> dict[s
     }
 
 
+def update_or_keep(config: dict[str, str], old_app: dict[str, Any] | None) -> dict[str, Any]:
+    """Update one app. If its upstream repository is gone, keep the last published entry,
+    so that one deleted repository does not stop updates for every other app."""
+    try:
+        return update_app(config, old_app)
+    except urllib.error.HTTPError as err:
+        if err.code not in (404, 410, 451) or not (old_app and old_app.get("versions")):
+            raise
+        print(f"::warning::{config['repository']} is unavailable (HTTP {err.code}); keeping its last entry")
+        return old_app
+
+
 def main(config_file: Path = CONFIG_FILE, source_file: Path = SOURCE_FILE) -> None:
     config = json.loads(config_file.read_text(encoding="utf-8"))
     source = json.loads(source_file.read_text(encoding="utf-8"))
     previous = {app["bundleIdentifier"]: app for app in source["apps"]}
-    apps = [update_app(item, previous.get(item["bundleIdentifier"])) for item in config]
+    apps = [update_or_keep(item, previous.get(item["bundleIdentifier"])) for item in config]
     source["apps"] = apps
     source["featuredApps"] = [a["bundleIdentifier"] for a in apps]
     payload = json.dumps(source, indent=2, ensure_ascii=False) + "\n"

@@ -3,6 +3,14 @@ name: Update AltStore source
 on:
   workflow_dispatch:
   push:
+    branches: [main]
+    paths:
+      - apps.json
+      - apps-nightly.json
+      - scripts/update_source.py
+      - .github/workflows/update.yml
+      - tests/test_source.py
+  pull_request:
     paths:
       - apps.json
       - apps-nightly.json
@@ -25,10 +33,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: true
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Generate source from upstream IPAs
@@ -38,6 +46,7 @@ jobs:
       - name: Validate generated source
         run: python3 -m unittest discover -s tests -v
       - name: Commit update if changed
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: |
           if ! git diff --quiet -- source.json source-nightly.json; then
             git config user.name 'github-actions[bot]'
