@@ -86,15 +86,18 @@ class TestUpdater(unittest.TestCase):
     def test_nightly_source(self):
         source = json.loads((s.ROOT / "source-nightly.json").read_text())
         config = json.loads((s.ROOT / "apps-nightly.json").read_text())
-        self.assertEqual(config[0]["repository"], "camhoc/Madeira")
+        self.assertEqual(config[0]["repository"], "domainus/Madeira")
         self.assertEqual(len(source["apps"]), 1)
         app = source["apps"][0]
         self.assertEqual(app["name"], "Madeira Nightly")
         self.assertEqual(app["bundleIdentifier"], "com.willfaust.madeora")
         self.assertTrue(app["versions"])
+        allowed_prefixes = (
+            "https://github.com/domainus/Madeira/releases/download/",
+            "https://github.com/camhoc/Madeira/releases/download/",
+        )
         for version in app["versions"]:
-            self.assertTrue(version["downloadURL"].startswith(
-                "https://github.com/camhoc/Madeira/releases/download/"))
+            self.assertTrue(version["downloadURL"].startswith(allowed_prefixes))
         main = json.loads(s.SOURCE_FILE.read_text())
         self.assertNotEqual(source["identifier"], main["identifier"])
         self.assertNotEqual(source["sourceURL"], main["sourceURL"])

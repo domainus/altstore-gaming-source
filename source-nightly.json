@@ -1,17 +1,17 @@
 {
   "name": "domainus Madeira Nightly",
-  "subtitle": "Madeira Nightly releases from camhoc/Madeira",
-  "description": "Unofficial AltStore Classic source tracking releases from the original developers. App downloads are directly from upstream GitHub.",
-  "website": "https://github.com/domainus/altstore-gaming-source",
+  "subtitle": "Madeira fork releases from domainus/Madeira",
+  "description": "AltStore Classic source tracking releases from domainus/Madeira. App downloads are directly from GitHub Releases.",
+  "website": "https://github.com/domainus/Madeira",
   "tintColor": "#365E98",
   "apps": [
     {
       "name": "Madeira Nightly",
       "bundleIdentifier": "com.willfaust.madeora",
-      "developerName": "camhoc",
-      "subtitle": "Nightly builds of Madeira for iPhone",
-      "localizedDescription": "Madeira Nightly runs Windows PC games on compatible iPhones using FEX-Emu, Wine, and Metal. This unofficial listing follows camhoc/Madeira releases. Requires JIT; follow the project instructions for device compatibility and setup.",
-      "iconURL": "https://raw.githubusercontent.com/camhoc/Madeira/main/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "developerName": "domainus",
+      "subtitle": "Fork builds of Madeira for iPhone",
+      "localizedDescription": "Madeira Nightly runs Windows PC games on compatible iPhones using FEX-Emu, Wine, and Metal. This listing follows domainus/Madeira releases (forked from camhoc/Madeira). Requires JIT; follow the project instructions for device compatibility and setup.",
+      "iconURL": "https://raw.githubusercontent.com/domainus/Madeira/main/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "category": "games",
       "tintColor": "#365E98",
       "versions": [
@@ -157,5 +157,5 @@
   "featuredApps": [
     "com.willfaust.madeora"
   ],
-  "iconURL": "https://raw.githubusercontent.com/camhoc/Madeira/main/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png"
+  "iconURL": "https://raw.githubusercontent.com/domainus/Madeira/main/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png"
 }

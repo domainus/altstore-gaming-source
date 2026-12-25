@@ -18,7 +18,7 @@ To enable public access, go to repository **Settings → General → Danger Zone
 
 ## Madeira Nightly
 
-[Madeira Nightly](https://github.com/camhoc/Madeira) is available through a separate feed in this repository:
+[Madeira Nightly](https://github.com/domainus/Madeira) is available through a separate feed in this repository:
 
 `https://raw.githubusercontent.com/domainus/altstore-gaming-source/main/source-nightly.json`
 
