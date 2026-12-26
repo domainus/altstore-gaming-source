@@ -16,6 +16,16 @@
       "tintColor": "#365E98",
       "versions": [
         {
+          "version": "0.3.16",
+          "buildVersion": "316",
+          "date": "2026-12-26",
+          "localizedDescription": "Nightly build of `domainus/Madeira` at `218e86fd` (based on upstream **`willfaust/Madeira` 0.3.13** `a0a94fea`).\n\n### New in 0.3.16 Nightly\n- **Game Patch Runner QA & Polish:**\n  - **Auto-quit on completion:** Patch installers run through a `start \"\" /wait` wrapper (`run-patch.bat`) without lingering background services; as soon as the installer exits, Madeira closes the Wine desktop and returns straight to the library.\n  - **Never saved to the library (+ automatic cleanup):** Hard-guarded `LibraryModel.save` and launch preparation so ephemeral patch sessions never appear in your game library, and automatically purges any leftover `Patch: ...` entries from earlier builds on startup.\n  - **Filename & batch polish:** ASCII-safe staged filenames for `cmd.exe` (preserving Unicode display names) and proper `%` escaping in target folder paths and arguments.\n- Includes full upstream `willfaust/Madeira` 0.3.13, DLsite/JAST/FANZA stores, SteamGridDB custom artwork, Unifideck-compatible `iroh` P2P save sync with `NewLook` UI, and 21 unique fork performance wins.\n\n### Artifact\n- File: `Madeira-0.3.16-nightly.ipa` (`0.3.16` / build `316`)\n- Size: `302890404` bytes\n- SHA-256: `9e06548906f6664bf135583a31ee2d4392f0ee368f5f739c6093e7b132a8e519`",
+          "downloadURL": "https://github.com/domainus/Madeira/releases/download/v0.3.16-nightly/Madeira-0.3.16-nightly.ipa",
+          "size": 302890404,
+          "sha256": "9e06548906f6664bf135583a31ee2d4392f0ee368f5f739c6093e7b132a8e519",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.3.15",
           "buildVersion": "315",
           "date": "2026-12-26",
@@ -123,16 +133,6 @@
           "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.230-og/Madeira.Nightly.230.og.ipa",
           "size": 366405722,
           "sha256": "56b978937b20bf6194459a8a31d8f65d2a85d582e97420434c76738bf64df4eb",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.2.229",
-          "buildVersion": "229",
-          "date": "2026-12-22",
-          "localizedDescription": "**Madeira Nightly 0.2.229**\n\n**On by default:**\n- Settings > Madeira Dock > Steam client: pick the January 2026 (still the default), September 2026 or November 2026 Steam client, then tap Switch (`MADEIRA_DOCK_CLIENT_CHOICE`)\n- 39 more games get recommended settings, only the games that had no list before (Reset to Recommended on the game's page) (`MADEIRA_PORTED_LISTS`, lists by bouza)\n- A game set to Wine Linux starts on Wine iOS by itself, with the reason shown, when the device has the small memory map or the game's anti-cheat is off (`MADEIRA_LINUX_AUTO_WINDOWS`)\n- Game lists updated: NieR:Automata, GTA V Enhanced, TEKKEN 8, Forza Horizon 5, SpaceEngine and Pacific Drive\n\n**Off:**\n- 32-bit Direct3D 8 games: run on DXMT's Direct3D 9 with `env.MADEIRA_D3D8 = d3d9` in the game's config (`MADEIRA_D3D8`, by bouza)\n- 32-bit DirectDraw games: run on cnc-ddraw with `env.MADEIRA_DDRAW = cnc` in the game's config (`MADEIRA_DDRAW`, by bouza)\n- Resident Evil 4 (2005): upload only the vertices a draw reads, with `env.DXMT_D9_VB_RANGE = 1` in the game's config (`DXMT_D9_VB_RANGE`, by bouza)\n- Fallout New Vegas: sound crash fix, with `env.MADEIRA_DSOUND_FREE_QUARANTINE = 1` in the game's config (`MADEIRA_DSOUND_FREE_QUARANTINE`)\n",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.229-og/Madeira.Nightly.229.og.ipa",
-          "size": 366330653,
-          "sha256": "826d29b644ac89952e5fd523d64ca5b7b54c030c851dca20d50a066dc0041cb3",
           "minOSVersion": "18.0"
         }
       ],
