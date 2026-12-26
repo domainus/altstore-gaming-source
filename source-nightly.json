@@ -16,6 +16,16 @@
       "tintColor": "#365E98",
       "versions": [
         {
+          "version": "0.3.7",
+          "buildVersion": "307",
+          "date": "2026-12-26",
+          "localizedDescription": "Madeira 0.3.7 Nightly (`buildVersion` 307) built locally from `domainus/Madeira` (`3e4bc1f` + iroh iOS `SystemConfiguration`/`libresolv` linker fix).\n\n### What's New\n- **DLsite & JAST USA stores** (#1): Interactive DLsite sign-in + Play v4 library sync + v3 downloads/multi-part extraction, and JAST USA v2 JWT auth + owned library + downloads.\n- **Unifideck-compatible `iroh` P2P save sync** (#2): Built-in Rust static library (`libmadeira_iroh.a`) + Swift UI for peer-to-peer save sync.\n- **In-prefix Windows patch installer runner & QA polish** (#4): Run `.exe` patches (e.g. Kagura Games patches) directly inside a game's Wine prefix; resolved all Swift compiler warnings.\n- **10x Win Hunt (10WH) performance improvements (#5, #6, #8–#17):**\n  - 40–45x faster startup & Steam Play prep (`RegistryText.swift` + `opendir`/`readdir`, #5)\n  - 11x NEON BC texture decoding on pre-A17 Pro GPUs (#6)\n  - 98–163x faster large wineserver requests/replies + `EINTR` fix (#8)\n  - 100–145x faster Steam repair/resume with APFS hole-skipping & 8x lower peak RAM (#9)\n  - 231x faster thread-exit wait doorbell (#10)\n  - 23–26x faster log scanning & 5.7x lower peak RAM (#11)\n  - 7.8–21.5x faster D3D12 frames via `use-once` per-encoder view declarations (#12)\n  - Opt-in FEX disk block cache (`env.FEX_BLOCKCACHE=1`, #13)\n  - 3.5–15x faster EA downloads with system zlib & 10x lower RAM (#14)\n  - Fault-free RWX for 32-bit Unity Mono (#15)\n  - 20–21x faster zstd 1.5.7 chunk decode (#16)\n  - 5.9–24.2x faster DXMT D3D11 dynamic buffer renames (#17)\n\nSHA-256 (`Madeira-0.3.7-nightly.ipa`): `6c0ba2f71b0ebf6dcf4c7529aef7c0b1acda3d0769e1ebf255aee7d75c770ace`",
+          "downloadURL": "https://github.com/domainus/Madeira/releases/download/v0.3.7-nightly/Madeira-0.3.7-nightly.ipa",
+          "size": 230095373,
+          "sha256": "6c0ba2f71b0ebf6dcf4c7529aef7c0b1acda3d0769e1ebf255aee7d75c770ace",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.2.236",
           "buildVersion": "236",
           "date": "2026-12-24",
@@ -124,16 +134,6 @@
           "size": 362005937,
           "sha256": "02ccfefba4b3c07264c08a11683cfe00e6153c0cc5466ca9c9e9acc525ff29ce",
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.2.216",
-          "buildVersion": "216",
-          "date": "2026-12-18",
-          "localizedDescription": "**Madeira Nightly 0.2.216**\n**Not yet run on a device.** Please send a log with Get Help for anything that breaks.\nFull source for this build is attached. Wine Linux engine by @twentyrru, using work by Zagrios.\n\n**On by default:**\n- Game logs now upload after every run, and can be turned off in Settings > Logs > Send crash reports (`MADEIRA_LOG_OUTBOX`, `MADEIRA_LOG_EVERY_RUN`)\n- Wine Linux is the default only for the Epic Games copy of Rocket League (`MADEIRA_LINUX_DEFAULT`)\n- Black Ops III recommended settings (`MADEIRA_BO3_LIST`)\n- Fix this game offers fixes from known log patterns (`MADEIRA_AUTO_FIX_LOG_RULES`)\n\n**Off:**\n- Auto-fix by itself: nothing is applied without a tap (`MADEIRA_AUTO_FIX_SELF`)\n\n**Recommended settings lists updated:**\n- A.A.U. Black Site\n- Dawn of Defiance\n- Hollow Knight\n- Library of Ruina\n- Lunar Eclipse\n- Minecraft Dungeons\n- Project Zomboid\n- TEKKEN 8\n- White Knuckle\n",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.216-og/Madeira.Nightly.216.og.ipa",
-          "size": 361751285,
-          "sha256": "94fb42f3d963f11bfcbd7321116606f049396e9c925fdcb0eddd757db7d24d2f",
-          "minOSVersion": "18.0"
         }
       ],
       "appPermissions": {
@@ -144,9 +144,7 @@
           "get-task-allow"
         ],
         "privacy": {
-          "NSBluetoothAlwaysUsageDescription": "Madeira uses Bluetooth to read the side buttons of a Logitech mouse, so games see them held down.",
-          "NSLocalNetworkUsageDescription": "Madeira uses the local network to pair with this device for JIT, without a computer, and to download Steam games from a PC on this network.",
-          "NSPhotoLibraryAddUsageDescription": "Madeira saves the screenshots you take in a game to your photo library. It never reads your photos."
+          "NSLocalNetworkUsageDescription": "Madeira uses the local network to pair with this device for JIT, download Steam games from a PC on this network, and sync game saves peer-to-peer with Unifideck or other Madeira devices."
         }
       }
     }
