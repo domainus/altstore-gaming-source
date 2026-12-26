@@ -16,6 +16,16 @@
       "tintColor": "#365E98",
       "versions": [
         {
+          "version": "0.3.15",
+          "buildVersion": "315",
+          "date": "2026-12-26",
+          "localizedDescription": "Nightly build of `domainus/Madeira` at `7426fe40` (based on upstream **`willfaust/Madeira` 0.3.13** `a0a94fea`).\n\n### New in 0.3.15 Nightly\n- **Bulletproof Game Patch Runner (`.exe` picker):**\n  - Uses direct UIKit `UIDocumentPickerViewController(forOpeningContentTypes: ..., asCopy: true)` presented directly over Game details (matching upstream `ModFilePicker`), so `.exe`, `.msi`, `.zip`, and `.7z` files in Downloads / iCloud Drive are always selectable and copied cleanly into the app without open-in-place errors or iOS 26 SwiftUI `.fileImporter` sheet collisions.\n  - Near-instant APFS staging for large 400+ MB patch `.exe` installers and cleaned-up description copy.\n- **Full upstream `willfaust/Madeira` 0.3.13** (`FEX`, `wine`, `dxmt` 0.3.13 + Mesa 26.2.4, new `LibraryHome`, built-in JIT allocator/host/pool meter, `EntitlementChecker`, expanded `AutoTuneCore`, D3D12 `barrier-split`/`nan-clean`, DXMT `0100`–`0105`).\n- **All fork additions:** DLsite, JAST USA & FANZA/DMM stores, SteamGridDB custom artwork (Covers, Heroes, Logos), Unifideck-compatible `iroh` P2P save sync with `NewLook` Sync Group UI, and 21 unique fork performance wins.\n\n### Artifact\n- File: `Madeira-0.3.15-nightly.ipa` (`0.3.15` / build `315`)\n- Size: `302882920` bytes\n- SHA-256: `589acfffa8551b63bb1d148afa414c3b4946ac0b0d08886e0a62ae62f5c9e449`",
+          "downloadURL": "https://github.com/domainus/Madeira/releases/download/v0.3.15-nightly/Madeira-0.3.15-nightly.ipa",
+          "size": 302882920,
+          "sha256": "589acfffa8551b63bb1d148afa414c3b4946ac0b0d08886e0a62ae62f5c9e449",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.3.9",
           "buildVersion": "309",
           "date": "2026-12-26",
@@ -123,16 +133,6 @@
           "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.229-og/Madeira.Nightly.229.og.ipa",
           "size": 366330653,
           "sha256": "826d29b644ac89952e5fd523d64ca5b7b54c030c851dca20d50a066dc0041cb3",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.2.225",
-          "buildVersion": "225",
-          "date": "2026-12-21",
-          "localizedDescription": "**Madeira Nightly 0.2.225**\n\n**On by default:**\n- The FPS overlay shows the real memory limit.\n- Digimon Story Time Stranger gets recommended settings.\n- Rocket League (Steam and Epic) gets recommended settings with more memory room (swap).\n\n**Off:**\n- Wine 12.0-rc2 video and web fixes (16 upstream Wine fixes), turned on in Digimon Story Time Stranger's recommended settings (`MADEIRA_WINE12_FIXES`, selection by emrah1818)\n",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.225-og/Madeira.Nightly.225.og.ipa",
-          "size": 365300883,
-          "sha256": "d387d2f352ae518812546bea36a9ef864d3481102fbd3b23db2648fc40241ec6",
           "minOSVersion": "18.0"
         }
       ],
