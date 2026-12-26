@@ -16,6 +16,16 @@
       "tintColor": "#365E98",
       "versions": [
         {
+          "version": "0.3.9",
+          "buildVersion": "309",
+          "date": "2026-12-26",
+          "localizedDescription": "Madeira 0.3.9 Nightly (`buildVersion` 309) built locally from `domainus/Madeira` (`391cc226`) — rebased onto upstream **`willfaust/Madeira:main` (`0.3.6` + Dec 25–26 PRs `#735`)** with all fork stores, custom artwork, P2P save sync, patch runner, and performance wins integrated.\n\n### What's New in 0.3.9 Nightly\n- **Full Upstream `0.3.0`–`0.3.6` + `#735` UI & Platform Sync:**\n  - New `NewLook` / `FluxLook` / `FluxScreens` UI, `ScreenEffects`, iOS 26 `VideoFrames` Smooth motion, `TouchRing` radial menu, `PadMacros`, `Magnifier`, `StorageManager`, `BulkGameActions`, `CompatibilityPage`, `AutoTune`, `Mods` & `AspectMods`, `Xbox`, `Amazon`, `GameJolt`, `Battle.net`, `GOGCloud`, `ObeliskLinux`, Chinese Windows language + bundled Chinese font (`#734`), WMV/EVR visual-novel video fixes (`#588`, `#631`, `#733`), and iPhone Duo display geometry (`#624`).\n- **FANZA / DMM Games Store (NEW):**\n  - Private `.nonPersistent()` `WKWebView` sign-in (`dmm.co.jp` / `dmm.com`), device-only Keychain cookie storage, FANZA/DMM `mylibrary` (`dlsoft` / `doujin`) + DMM Game Player v5 check with graceful Japan-region handling, Shift-JIS archive & multi-part extraction, redacted tap-to-copy serial keys, and interactive download handoff (`env.MADEIRA_DMM=0` switch).\n- **SteamGridDB Custom Artwork (NEW):**\n  - Built-in SteamGridDB v2 browser for **Covers (Grids)**, **Heroes (Wide Banners)**, and **Transparent Logos** across every game in Madeira, using your own personal API key stored in device-only Keychain (**Settings › Look › SteamGridDB Artwork** or inline inside any game's artwork picker), with Steam App ID auto-match, NSFW filter toggle, and per-slot/full Reset (`env.MADEIRA_STEAMGRIDDB=0` switch).\n- **Unifideck-Compatible `iroh` P2P Save Sync with NewLook Sync Group UI:**\n  - Upgraded `NewLook`-styled **Create New Sync Group** / **Invite Device** (QR code, Copy Ticket, `ShareLink`, 6-digit PIN with countdown) / **Join Group** (Nearby Wi-Fi LAN discovery, Ticket paste, IP & PIN) / Paired Dashboard (`Sync Now`, Recent Activity, Leave Group).\n- **DLsite & JAST USA Stores + In-Prefix `.exe` Patch Runner (`GamePatchRunner`):**\n  - Wired into both classic and `NewLook` / `FluxScreens` UIs across all stores.\n- **22 Non-Overlapping 10x Win Hunt (10WH) Performance Wins:**\n  - `RegistryText` startup/Play prep, >64 KB wineserver doorbell, thread-exit doorbell, Unity RWX alias guard, `ClipCursor` fast path, `MADEIRA_SRV_DIRECT` freeze fixes, `ntdll` `dircache_created`, `Winios` `MadeiraWindowLayer` (no 0.25 s GDI cross-fade), `madeira_farm_link`, `madeira-d3d12` (`use-once`, `table-reuse`, `compute-open`, `pso-stage-memo`), DXMT `0098-dynamic-rename-no-walk`, Steam `SEEK_DATA` verify / official zstd 1.5.7 / delta refresh / `SteamDownloadMeter` redraw isolation, `LogSummary` `memmem`, EA system `zlib` + backpressure, GOG/Epic fast refresh, and GOG/EA interrupted download resume.\n\nSHA-256 (`Madeira-0.3.9-nightly.ipa`): `b9c70c5dde09f078767dfc16767f63cf14d86dc244ce50967281fcf1b4e04367`",
+          "downloadURL": "https://github.com/domainus/Madeira/releases/download/v0.3.9-nightly/Madeira-0.3.9-nightly.ipa",
+          "size": 295024821,
+          "sha256": "b9c70c5dde09f078767dfc16767f63cf14d86dc244ce50967281fcf1b4e04367",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.3.8",
           "buildVersion": "308",
           "date": "2026-12-26",
@@ -124,16 +134,6 @@
           "size": 365300883,
           "sha256": "d387d2f352ae518812546bea36a9ef864d3481102fbd3b23db2648fc40241ec6",
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.2.224",
-          "buildVersion": "224",
-          "date": "2026-12-21",
-          "localizedDescription": "**Madeira Nightly 0.2.224**\n\n**On by default:**\n- Touch controls: 8-way D-pad, and Latch on controller buttons (`MADEIRA_TOUCH_DPAD8`, `MADEIRA_PAD_LATCH`)\n- Touch controls: drag while a button is held, typed button size, left and right click sides on a look zone, swipes that step through number keys, and managing layouts outside a game are now on (`MADEIRA_BUTTON_DRAG`, `MADEIRA_BUTTON_SIZE_TOOLS`, `MADEIRA_LOOK_CLICK_SIDES`, `MADEIRA_SWIPE_COUNT`, `MADEIRA_LAYOUT_MANAGER`)\n- A game's own fixes turn on by themselves for that game (`MADEIRA_GAME_FIXES_AUTO`)\n- Get Help reports include the Wine Linux game log (`MADEIRA_HELP_LINUX_LOG`)\n- Swap turns on by itself on devices with a small memory map (`MADEIRA_SWAP_SMALL_MAP`, VertXcorporation)\n- New and updated recommended settings (Reset to Recommended on the game's page): Resident Evil Requiem, State of Decay 2, Pacific Drive (`MADEIRA_BRING_BACK_LISTS`)\n\n**Off:**\n- Vulkan games: try MetalVulkan instead of MoltenVK with `vulkan = metalvulkan` in the game's config (`MADEIRA_METALVULKAN`, MetalVulkan by BOR1NG)\n- Forza Horizon 5: extra fix (`MADEIRA_SELF_VM_WRITE`)\n- Euro Truck Simulator 2 and American Truck Simulator: extra fix (`MADEIRA_TINY_WINDOW_FIX`)\n- Direct3D 12 games: extra fix (`MADEIRA_D3D12_DXBC_SLOTS`)\n- SpaceEngine: more memory details in the log, not a fix (`MADEIRA_MEM_BREAKDOWN`)\n- Yakuza Kiwami R: extra fix (`MADEIRA_EXE_WINDOW_END_PARENT_IN_WAIT`)\n- Drunken Goddess Reflux: video fixes (`MADEIRA_NV12`, `MADEIRA_WG_AVC_APERTURE`; NV12 by VertXcorporation)\n- Hotline Miami, The Binding of Isaac and FEZ: extra fix (`MADEIRA_SHORT_MAP_HOLD_WALK`)\n- TrackMania Nations Forever: extra fix (`DXMT_D3D9_DEC3N_FETCH`)\n\n",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.224-og/Madeira.Nightly.224.og.ipa",
-          "size": 365288724,
-          "sha256": "0a9e889ac99d2873ad54e709749990dc4bfd34d0dfa9a5e91f311e275af5b15e",
-          "minOSVersion": "18.0"
         }
       ],
       "appPermissions": {
@@ -144,7 +144,9 @@
           "get-task-allow"
         ],
         "privacy": {
-          "NSLocalNetworkUsageDescription": "Madeira uses the local network to pair with this device for JIT, download Steam games from a PC on this network, and sync game saves peer-to-peer with Unifideck or other Madeira devices."
+          "NSBluetoothAlwaysUsageDescription": "Madeira uses Bluetooth to read the side buttons of a Logitech mouse, so games see them held down.",
+          "NSLocalNetworkUsageDescription": "Madeira uses the local network to pair with this device for JIT, download Steam games from a PC on this network, and sync game saves peer-to-peer with Unifideck or other Madeira devices.",
+          "NSPhotoLibraryAddUsageDescription": "Madeira saves the screenshots you take in a game to your photo library. It never reads your photos."
         }
       }
     }
