@@ -16,6 +16,16 @@
       "tintColor": "#365E98",
       "versions": [
         {
+          "version": "0.3.19",
+          "buildVersion": "319",
+          "date": "2026-12-26",
+          "localizedDescription": "**New since 0.3.13** (0.3.14 to 0.3.18 were test builds: everything in them is here)\n\n<!-- news: Lossless Scaling frame generation, importing your own games, and Vulkan games that show FPS and can be paused. -->\n\n**The app**\n- Lossless Scaling frame generation, 2x, 3x or 4x, for DirectX 10, 11 and 12 games. You need your own copy of Lossless Scaling on the Steam account you use in Madeira. Set it up in Settings > Display and Graphics, then choose it on a game's page under Display\n- Madeira has its own VPN for JIT (needs a paid certificate and a signer that allows it), so you may not need LocalDevVPN. Settings > JIT has a test button. LocalDevVPN works as before\n- Add a Game can import a game from a folder or a zip. You can pause it and go on later\n- A new app icon in frosted glass\n- The overlay shows FPS, GPU and GPU MS in Vulkan games, and Pause works in them\n- The new Library is in German, Spanish, Korean, Brazilian Portuguese, Russian and Simplified Chinese, scrolls smoother and follows your controller\n- The Delete window names the folder that will be deleted\n- Game ratings now follow all runs of a game instead of the last one. 115 ratings were corrected\n- On iPhones with 12 GB of memory and iOS 27, a notice says when this copy of Madeira gets less memory than it could\n- Shake your device on the Credits page\n\n**Downloads**\n- Steam and EA downloads should unpack faster\n- A Steam download goes on when Steam refuses a small shared part, as with BioShock and Mafia\n- A Steam game sold in certain languages only installs in one that your copy includes\n\n**Speed and memory**\n- DirectX 12 games have less to do for every drawn object\n- Compressed textures unpack faster on iPhones before the 15 Pro\n- Large shaders in DirectX 10 and 11 games are read faster\n- Small buffers take less memory in Just Cause 3, Stray, Hearts of Iron IV, Scarlet Nexus, Palworld, Sifu, Tekken 7, Kingdom Hearts III and Tell Me Why\n- State of Decay 2 can use its swap file for more of its memory, so it shouldn't run out as fast\n- New settings for Dead Island Definitive Edition on devices with less memory\n\n**Games**\n- Star Wars Battlefront II (2005) should load maps faster\n- Fixes for starting and loading Black Ops III\n- Overwatch gets a normal PC screen, and its settings also apply when you start it from the Battle.net installer. It still doesn't get into the game\n- Xbox games such as State of Decay 2 should remember your sign-in\n- Leaving a Vulkan game and coming back shouldn't crash it\n- Buttons in the EA app's installer take clicks\n\n**Before you install**\n- It installs over the version you have and uses the same app ID. The build number is 319.\n- Game logs are sent to the Madeira team after each run. To stop that: Settings > Logs > Send crash reports.\n\n**What might not work yet**\n- Madeira's own VPN has worked on one iPhone. It has not been tried with a free Apple account, or through SideStore or AltStore. If your signer removes the VPN permission, it stays off and the LocalDevVPN steps are used. It adds one more App ID, which counts toward the 10 a free account can have. If the install fails for that reason, stay on 0.3.13 for now.\n- Lossless Scaling, importing a game, and the pause, GPU numbers and return for Vulkan games passed their tests on a computer. They have not been confirmed on an iPhone or iPad yet.\n- The same goes for the fixes for Steam and EA downloads, Black Ops III, State of Decay 2, Star Wars Battlefront II, Dead Island and the EA installer. If one of them doesn't help, send a report with Get Help in the app.\n\n**Source:** the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nSource of the MIDI sound bank (TimGM6mb, GPL-2.0) with its notices: Madeira-0.3.19-soundfont-source.zip\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.\n\n---\n\nWill Faust created Madeira, and none of this would be possible ",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.19/Madeira-0.3.19.ipa",
+          "size": 437829083,
+          "sha256": "9a9fe8d870c0207148cbb59c0a7c5c34cf8f0eb70f018c8b9153d5bff4ff4d38",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.3.13",
           "buildVersion": "313",
           "date": "2026-12-26",
@@ -110,6 +120,7 @@
         "entitlements": [
           "com.apple.developer.kernel.extended-virtual-addressing",
           "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.networking.networkextension",
           "com.apple.security.cs.allow-jit",
           "get-task-allow"
         ],
