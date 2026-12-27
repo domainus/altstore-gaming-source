@@ -16,6 +16,16 @@
       "tintColor": "#365E98",
       "versions": [
         {
+          "version": "0.3.23",
+          "buildVersion": "323",
+          "date": "2026-12-27",
+          "localizedDescription": "Madeira 0.3.23 Nightly (domainus fork)\n\nNew in 0.3.23 Nightly:\n- Full upstream willfaust/Madeira 0.3.23 (Lossless Scaling frame generation, built-in VPN packet tunnel extension for JIT, Game Imports, RuntimeDownload, 120 Hz smooth library scrolling, FEX/DXMT/Wine 0.3.23 updates, and upstream-merged 10WH performance fixes)\n- Preserved all unique fork performance wins (file-dircache-add, RWX alias-overlap guard, Steam delta refresh adapted for Lossless Scaling, SteamDownloadMeter, SEEK_DATA, LogSummary memmem, Winios layer, GOG/Epic refresh & resume)\n- Preserved all fork features: DLsite, JAST USA & FANZA/DMM stores, SteamGridDB custom artwork (Covers, Heroes, Logos), iroh P2P save sync with NewLook UI, and Game Patch Runner with auto-quit and library purge\n\nCommit: 3f3da4b5fa71f983dce2d66d2b29f924c7d0eb50\nBundle version: 0.3.23 (323)\nSize: 305038821 bytes",
+          "downloadURL": "https://github.com/domainus/Madeira/releases/download/v0.3.23-nightly/Madeira-0.3.23-nightly.ipa",
+          "size": 305038821,
+          "sha256": "d76ff38c9b1a2ed2a51af6ac71a0c44f10ce632e09802c151052b9916a1e506a",
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.3.16",
           "buildVersion": "316",
           "date": "2026-12-26",
@@ -124,22 +134,13 @@
           "size": 366628643,
           "sha256": "9d126c2189cc46c188db1f72473a66c7f08e51b844843a52a3ed9b6ed557062c",
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.2.230",
-          "buildVersion": "230",
-          "date": "2026-12-22",
-          "localizedDescription": "**Madeira Nightly 0.2.230**\n\n**On by default:**\n- Windows desktop: drag shortcut icons; they snap to a grid and keep their places (`MADEIRA_DESKTOP_MOVABLE_ICONS`)\n- The in-game 60 / 40 / 30 FPS limit now also holds games that draw with Vulkan (`MADEIRA_VK_FPS_CAP`)\n- Touch controls: key and mouse buttons get \"Rapid fire (hold repeats)\" with a presses-a-second slider, asked for by Sambecat (`MADEIRA_TOUCH_RAPID`)\n- Windows crash codes get a \"What it means / Probably\" line in the alert and in madeira-summary.txt (`MADEIRA_CRASH_WORDS`)\n- Performance overlay: SWAP now shows the swap storage really used and SWAP A/S shows the address space it backs, suggested by spidy123222 (`MADEIRA_SWAP_DISK_OVERLAY`)\n- Steam downloads: a DLC whose files sit in its own product info, like Cyberpunk 2077: Phantom Liberty, is listed and downloaded, reported by bouza (`MADEIRA_STEAM_DLC_OWN_DEPOTS`)\n\n**On by itself for one game only:**\n- S.T.A.L.K.E.R. Shadow of Chernobyl, Clear Sky and Call of Pripyat: the shader compiler accepts the word point and six more words as names, register(ps, c0) style reservations, and a ps_1_x texld retry as ps_2_0 (`MADEIRA_HLSL_POINT_NAME`, `MADEIRA_HLSL_KEYWORD_NAMES`, `MADEIRA_HLSL_REGISTER_TARGET`, `MADEIRA_HLSL_SM1_TEXLD`)\n- Garry's Mod: a token query with no SID no longer crashes wow64 (`MADEIRA_WOW64_TOKEN_NULL_SID`)\n- Far Cry 3 and Trackmania: overlapped I/O polls let system completions run (`MADEIRA_OVERLAPPED_SYSTEM_APC`)\n\n**Off:**\n- MessageBoxTimeout closes its box when the time is up, with `env.MADEIRA_MSGBOX_TIMEOUT = 1` in the game's config (`MADEIRA_MSGBOX_TIMEOUT`)\n- DirectInput survives a 32-bit game callback that cleans the stack the wrong way, with `env.MADEIRA_DINPUT_CDECL_CALLBACKS = 1` (`MADEIRA_DINPUT_CDECL_CALLBACKS`)\n- DXMT refuses a texture size no Apple GPU accepts, with `env.DXMT_MTL_TEX_FAIL = 1` (`DXMT_MTL_TEX_FAIL`)\n- Frame generation: a spare interpolator and a switch-off below iOS 26, only where a game's Frame generation setting is on (`MADEIRA_FRAMEGEN`)\n\nCoffees help pay for Get Help and Claude, the tools behind every build. https://buymeacoffee.com/camhawk\n",
-          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.230-og/Madeira.Nightly.230.og.ipa",
-          "size": 366405722,
-          "sha256": "56b978937b20bf6194459a8a31d8f65d2a85d582e97420434c76738bf64df4eb",
-          "minOSVersion": "18.0"
         }
       ],
       "appPermissions": {
         "entitlements": [
           "com.apple.developer.kernel.extended-virtual-addressing",
           "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.networking.networkextension",
           "com.apple.security.cs.allow-jit",
           "get-task-allow"
         ],
